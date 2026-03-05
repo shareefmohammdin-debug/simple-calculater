@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="clac_style.css">
+</head>
+<body>
+    <div class="continer">
+        <div class="calc">
+           <form>
+            <div class="display">
+                <input type="text" name="display" id="change">
+            </div>
+            <div>
+                <input type="button" value="AC" onclick="display.value = '' ; updateFontSize()" class="operator red">
+                <input type="button" value="BC" onclick="display.value = display.value.toString().slice(0,-1) ; updateFontSize()" class="operator">
+                <input type="button" value="." onclick="display.value += this.value ; updateFontSize()" class="operator big">
+                <input type="button" value="/" onclick="display.value += this.value ; updateFontSize()" class="operator">
+            </div>
+            <div>
+                <input type="button" value="7" 
+                onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="8" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="9" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="*" onclick="display.value += this.value ; updateFontSize()"class="operator">
+            </div>
+            <div>
+                <input type="button" value="4" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="5" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="6" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="-" onclick="display.value += this.value ; updateFontSize()" class="operator">
+            </div>
+            <div>
+                <input type="button" value="1" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="2" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="3" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="+" onclick="display.value += this.value ; updateFontSize()" class="operator">
+            </div>
+            <div>
+                <input type="button" value="00" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="0" onclick="display.value += this.value ; updateFontSize()">
+                <input type="button" value="=" class="equal operator" onclick="display.value = eval(display.value)">
+            </div>
+           </form>
+        </div>
+    </div>
+
+    <script src="calc_app.js"></script>
+</body>
+</html>
