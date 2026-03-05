@@ -1,9 +1,9 @@
-// if display.len > 13 font-size = 30px 
+// if display.length > 13 font-size = 30px 
 
 let display = document.getElementById('change')
 
 function updateFontSize() {
-    const length = display.value.length ;
+    const length = display.length ;
     if(length > 15){
         display.style.fontSize = "20px"
     }else if(length > 10){
