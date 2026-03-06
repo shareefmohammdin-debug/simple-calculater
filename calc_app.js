@@ -3,7 +3,7 @@
 let display = document.getElementById('change')
 
 function updateFontSize() {
-    const length = display.length ;
+    const length = display.value.length ;
     if(length > 15){
         display.style.fontSize = "20px"
     }else if(length > 10){
